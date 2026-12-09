@@ -6,3 +6,7 @@ YOOO
 
 print()
 '''
+
+
+I dont understand how GitHub works, will it like copilot what ever I write that is new?
+
